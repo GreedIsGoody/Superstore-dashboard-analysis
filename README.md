@@ -5,6 +5,8 @@ Retail & Product Analytics Dashboard: Margin Leakage & Cohort Retention (Superst
 
 An end-to-end product and business analytics project built in Microsoft Excel using the Superstore retail dataset (Superstore.xlsx). The goal was to clean raw transactional data, build an interactive KPI dashboard, diagnose hidden margin leaks across states and product categories, and evaluate customer retention through cohort analysis.
 
+![Dashboard Preview](screenshot/dashboard.jpg)
+
 📊 Executive KPIs (Top Banner — Excluding Returned Orders)
 
 All top-level metrics are dynamically calculated from non-returned transactions (Is_Returned = "No"):
