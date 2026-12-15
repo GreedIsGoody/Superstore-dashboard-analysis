@@ -49,7 +49,7 @@ All top-level metrics are dynamically calculated from non-returned transactions 
 1. Cap Discounts at 20% in Unprofitable States (Margin Recovery):
 	• Hypothesis: Capping maximum discounts at 20% for repeat customers in high-loss states (Texas, Pennsylvania, Ohio, Illinois)—and replacing deep price cuts with value-added perks (e.g., free shipping or loyalty points)—will recover +$80K–$120K in net profit without hurting retention.
 	• A/B Test Design: Split repeat traffic in target states 50/50 into Control (current discount rules) and Treatment (20% discount cap). Track Net Profit per User as the primary metric, with Conversion Rate and Repeat Rate as guardrail metrics.
-2. Reinvest Saved Margin into New User Acquisition:
+2. Reinvest Saved Margin into New Customer Acquisition:
 	• Redirect part of the recovered margin into acquisition marketing and A/B test a 15–20% First-Order Welcome Offer to rebuild new customer cohorts without eroding long-term unit economics.
 
 🛠 Excel Tools & Techniques Used
